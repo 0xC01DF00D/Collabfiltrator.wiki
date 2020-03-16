@@ -1,5 +1,8 @@
 # Installation in Burp:
 
+#### Download Jython:
+<a href = "https://www.jython.org/download.html">Download Jython's Standalone Jar</a>
+
 #### Configure Jython:
 Under the `Extender` Tab, Select the `Options` subtab.
 - Set path to Jython Jar file.
