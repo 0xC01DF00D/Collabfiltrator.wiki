@@ -1,4 +1,4 @@
-# Installation in Burp:
+# Installation in Burp Suite Professional:
 
 #### Download Jython:
 <a href = "https://www.jython.org/download.html">Download Jython's Standalone Jar</a>
